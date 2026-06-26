@@ -35,4 +35,4 @@ Every system follows the same architecture:
 
 ---
 
-📄 [Portfolio](https://pah0315.github.io) · [LinkedIn](https://www.linkedin.com/in/peter-harrison-z90) · [Email](mailto:pah0315@gmail.com)
+📄 [Portfolio](https://pah0315.github.io) · [Architecture Docs](https://github.com/pah0315/ai-ops-architecture) · [LinkedIn](https://www.linkedin.com/in/peter-harrison-z90) · [Email](mailto:pah0315@gmail.com)
