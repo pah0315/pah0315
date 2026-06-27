@@ -14,7 +14,7 @@ I build in [Cursor](https://cursor.com) daily. Every system below was built ther
 
 | System | What it does | Signal |
 |---|---|---|
-| **Ticket Routing & Investigation** | Multi-agent system: auto-classifies tickets, runs parallel evidence gathering across 6+ integrations, routes on confidence levels | ~20% productivity gain, 500+ tickets |
+| **Ticket Routing & Investigation** | Multi-agent system: auto-classifies tickets, runs parallel evidence gathering across 6+ integrations, routes on confidence levels | 5,000+ tickets, currently 40/day |
 | **Quality Validation Pipeline** | 4-layer gate for AI-generated replies: guardrails → behavioral checks → voice matching → conflict resolution | ~60% catch rate |
 | **42-Skill Tooling Library** | Internal AI tools across 9 domains with self-install design and governance framework | 3 people onboarded week 1, no hands-on help |
 | **AI Training Program** | Org-wide curriculum, 28-day build, personalized system builder | 100+ users, adopted outside support |
